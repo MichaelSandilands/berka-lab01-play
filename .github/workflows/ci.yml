@@ -23,4 +23,4 @@ jobs:
           curl -sSfLO "https://github.com/gitleaks/gitleaks/releases/download/v${VERSION}/${file}"
           echo "${SHA256}  ${file}" | sha256sum --check
           tar -xzf "${file}" gitleaks
-          ./gitleaks git --redact --verbose --no-banner
+          ./gitleaks git --redact --verbose --no-banner --log-opts=HEAD
